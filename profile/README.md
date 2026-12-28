@@ -1,7 +1,6 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/discord-rt/.github/main/profile/wordmark-dark.png">
-    <img alt="discord.rt. Build Discord bots in Rattle. Commands, buttons, voice and more" src="https://raw.githubusercontent.com/discord-rt/.github/main/profile/wordmark-light.png" width="100%">
+    <img alt="discord.rt. Build Discord bots in Rattle. Commands, buttons, voice and more" src="https://raw.githubusercontent.com/discord-rt/.github/main/profile/wordmark-dark.png" width="100%">
   </picture>
 </p>
 
