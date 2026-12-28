@@ -1,12 +1,25 @@
-## Hi there 👋
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="wordmark-dark.png">
+    <img alt="discord.rt" src="wordmark-light.png" width="620">
+  </picture>
+</h1>
 
-<!--
+**discord.rt** is an open-source library for making Discord bots in
+[Rattle](https://github.com/anthropics/rattle). It is written in Rattle too.
 
-**Here are some ideas to get you started:**
+- **Commands:** slash commands, buttons, menus and forms
+- **Voice:** play music and sounds, with end-to-end encryption
+- **Framework:** cooldowns, permission checks and automatic `/help`
+- **Safe by default:** messages ping nobody unless you say so
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+### Get started
+
+- [Set up your first bot](https://github.com/24-ghost-the-killer/discord.rt/blob/main/docs/SETUP.md)
+- [Guide](https://github.com/24-ghost-the-killer/discord.rt/blob/main/docs/GUIDE.md)
+- [Help out](https://github.com/24-ghost-the-killer/discord.rt/blob/main/CONTRIBUTING.md)
+
+> Rattle is a research preview, and no expert has reviewed this library's
+> security. Don't use it for anything important yet.
+
+This is an unofficial project. It has nothing to do with Discord Inc. or Anthropic.
