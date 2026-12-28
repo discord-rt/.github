@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  <a href="https://discord.gg/mjQnPc2yMW"><img alt="Join the Discord server" src="https://img.shields.io/badge/Discord-join%20the%20server-555"></a>
+</p>
+
+<p align="center">
   <b>
     <a href="https://github.com/discord-rt/discord.rt/blob/main/docs/SETUP.md">Set up your first bot</a> &nbsp;·&nbsp;
     <a href="https://github.com/discord-rt/discord.rt/blob/main/docs/GUIDE.md">Guide</a> &nbsp;·&nbsp;
