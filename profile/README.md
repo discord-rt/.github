@@ -1,7 +1,7 @@
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/discord-rt/.github/main/profile/wordmark-dark.png">
-    <img alt="discord.rt" src="https://raw.githubusercontent.com/discord-rt/.github/main/profile/wordmark-light.png" width="620">
+    <img alt="discord.rt" src="https://raw.githubusercontent.com/discord-rt/.github/main/profile/wordmark-light,ong.webp" width="620">
   </picture>
 </h1>
 
